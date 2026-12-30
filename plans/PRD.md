@@ -22,10 +22,10 @@ Ao trabalhar com IA em projetos de código sem documentação estruturada, é co
 
 ### Dentro do Escopo (MVP)
 
-* \[ \] Estrutura semântica e responsiva em `index.html`.
-* \[ \] Estilização consistente e organizada em `styles.css`, respeitando as definições do `DESIGN-SYSTEM.md`.
-* \[ \] Interações e lógica no frontend com JavaScript puro em `script.js`.
-* \[ \] Fluxo de atualização contínua da documentação (`TASKS.md` e `CHANGELOG.md`) ao concluir tarefas.
+* \[x\] Estrutura semântica e responsiva em `index.html`.
+* \[x\] Estilização consistente e organizada em `styles.css`, respeitando as definições do `DESIGN-SYSTEM.md`.
+* \[x\] Interações e lógica no frontend com JavaScript puro em `script.js`.
+* \[x\] Fluxo de atualização contínua da documentação (`TASKS.md` e `CHANGELOG.md`) ao concluir tarefas.
 
 ### Fora do Escopo
 

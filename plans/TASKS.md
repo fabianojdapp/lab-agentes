@@ -22,3 +22,18 @@ Execute **apenas uma tarefa por vez**. Ao concluir e validar, marque `[x]` e reg
 * \[x\] Testar responsividade básica em telas menores (mobile) e desktop.
 * \[x\] Verificar acessibilidade básica (contraste, labels de formulários e foco por teclado).
 * \[x\] Registrar o fechamento do ciclo inicial no `CHANGELOG.md`.
+
+## Fase 4: Correção de Inconsistências
+
+* [x] Marcar como concluídos os itens do MVP em `plans/PRD.md`.
+* [ ] Corrigir a introdução de `plans/DESIGN-SYSTEM.md`, que cita "projeto XYZ" e "página de autenticação".
+* [ ] Trocar as citações a `design-system.md` por `DESIGN-SYSTEM.md` nos arquivos do projeto, sem mexer no histórico do `CHANGELOG.md`.
+* [ ] Padronizar a marca em `index.html` usando o nome: (escreva aqui o escolhido).
+* [ ] Corrigir o link do LinkedIn em `index.html` para: (escreva aqui o endereço).
+* [ ] Registrar a fonte DM Sans em `plans/DESIGN-SYSTEM.md` como fonte do texto normal.
+
+- ## cria um título.
+- [ ] é uma tarefa pendente.
+- [x] é uma tarefa concluída.
+
+As tarefas antigas aparecem como \[x\], com barras. O significado é o mesmo.

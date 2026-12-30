@@ -2,6 +2,8 @@
 
 Registro resumido das alterações realizadas no projeto (mais recente no topo).
 
+## \[0.1.10\] - 2026-12-30 — `plans/PRD.md`: itens do MVP marcados como concluídos; motivo: alinhar o PRD às Fases 1–3 já finalizadas em `plans/TASKS.md`.
+
 ## \[0.1.9\] - 2026-12-30 — `index.html` e `styles.css`: botão "Vamos conversar" removido do cabeçalho (duplicava o destino `#contato`) e o link "Contato" do menu passou a usar o estilo de botão do antigo CTA (fundo escuro), com espaçamento no desktop; motivo: eliminar redundância mantendo o destaque visual.
 
 ## \[0.1.8\] - 2026-12-30 — Fase 3 concluída: responsividade validada de 280 a 1440 px (sem overflow horizontal) e acessibilidade conferida (contraste AA, sem formulários e foco visível por teclado); `index.html`: botão do menu móvel movido para antes da navegação no DOM para o Tab alcançar os links ao abrir o menu; ciclo inicial encerrado com as Fases 1–3 completas em `plans/TASKS.md`.
