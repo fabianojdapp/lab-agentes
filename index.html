@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>João J Silva – Desenvolvedor Web | Portfólio</title>
+  <meta name="description" content="Portfólio de João J Silva, desenvolvedor web iniciante em transição de carreira. Conheça minha história, habilidades, projetos e formas de contato.">
+  <meta name="author" content="João J Silva">
+  <meta name="theme-color" content="#fff6f9">
+  <meta property="og:title" content="João J Silva – Desenvolvedor Web">
+  <meta property="og:description" content="Especialista em apresentar produtos e serviços de forma profissional na internet. Conheça meu trabalho e vamos conversar.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23170109'/%3E%3Ctext x='11' y='47' font-family='Arial, Helvetica, sans-serif' font-size='44' font-weight='800' fill='%23fff6f9'%3EJ%3C/text%3E%3Ccircle cx='49' cy='45' r='6' fill='%23f51d6b'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Inter:wght@600;700;800&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Sprite de ícones desenhados à mão em SVG (sem imagens de stock) -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24">
+      <path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-spark" viewBox="0 0 48 48">
+      <path d="M24 1c2.5 13 9.9 20.5 23 23-13.1 2.5-20.5 10-23 23C21.5 34 14.1 26.5 1 24 14.1 21.5 21.5 14 24 1Z"/>
+    </symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24">
+      <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-layout" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M3 9h18M9 9v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-bolt" viewBox="0 0 24 24">
+      <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24">
+      <path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9L11 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M3.5 7.5 12 13.5l8.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 0 2.48 6a2.5 2.5 0 0 0 2.5-2.5ZM3 8.5h4V21H3V8.5Zm6.5 0h3.8v1.7h.1c.5-.98 1.8-2 3.8-2 4.1 0 4.8 2.7 4.8 6.2V21h-4v-5.9c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21h-4V8.5Z"/>
+    </symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.2-1.4A9.9 9.9 0 1 0 12.04 2Zm0 18a8.06 8.06 0 0 1-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3a8.1 8.1 0 1 1 6.9 3.8Zm4.5-6c-.24-.12-1.45-.72-1.68-.8-.22-.08-.38-.12-.55.12-.16.25-.63.8-.77.97-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.97-1.21-.73-.65-1.22-1.46-1.36-1.7-.14-.25-.02-.38.1-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.3-.22.25-.86.84-.86 2.04s.88 2.37 1 2.53c.12.17 1.73 2.64 4.2 3.7.59.26 1.04.41 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.45-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.46-.29Z"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio">
+        <span class="brand__mark" aria-hidden="true">J</span>
+        <span class="brand__name">joãozinho<span class="brand__tld">.dev</span></span>
+        <span class="sr-only">— João J Silva, ir para o início</span>
+      </a>
+
+      <!-- Botão antes do menu no DOM: ao abrir no mobile, o Tab segue para os links -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação" data-nav-toggle>
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#inicio">Início</a></li>
+          <li><a class="site-nav__link" href="#sobre">Sobre</a></li>
+          <li><a class="site-nav__link" href="#habilidades">Habilidades</a></li>
+          <li><a class="site-nav__link" href="#projetos">Projetos</a></li>
+          <li><a class="btn btn--secondary btn--small site-nav__cta" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="container hero__inner">
+        <svg class="hero__spark hero__spark--left" aria-hidden="true" focusable="false"><use href="#icon-spark"></use></svg>
+        <svg class="hero__spark hero__spark--right" aria-hidden="true" focusable="false"><use href="#icon-spark"></use></svg>
+
+        <p class="status"><span class="status__dot" aria-hidden="true"></span>Disponível para novos projetos</p>
+
+        <h1 class="hero__title" id="hero-titulo">
+          <span class="hero__name">João J Silva</span>
+          <span class="hero__role">– Desenvolvedor <span class="hero__highlight">Web</span></span>
+        </h1>
+
+        <p class="hero__lead">Especialista em apresentar produtos e serviços de forma profissional na internet.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projetos">Ver projetos <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-down"></use></svg></a>
+          <a class="btn btn--secondary" href="#contato">Vamos conversar</a>
+        </div>
+
+        <!-- Janela ilustrativa: código que vira página, feita só com HTML e CSS -->
+        <div class="hero__window" aria-hidden="true">
+          <div class="window__bar">
+            <span class="window__dots"><span></span><span></span><span></span></span>
+            <span class="window__address">joaozinho.dev/ola-mundo</span>
+            <span class="window__live">no ar</span>
+          </div>
+          <div class="window__body">
+            <div class="window__code">
+              <span class="code__line"><span class="code__num">1</span><span class="code__text"><span class="tok-key">const</span> <span class="tok-var">joaozinho</span> <span class="tok-punc">= {</span></span></span>
+              <span class="code__line"><span class="code__num">2</span><span class="code__text">  <span class="tok-prop">cargo</span><span class="tok-punc">:</span> <span class="tok-str">"Desenvolvedor Web"</span><span class="tok-punc">,</span></span></span>
+              <span class="code__line"><span class="code__num">3</span><span class="code__text">  <span class="tok-prop">foco</span><span class="tok-punc">:</span> <span class="tok-str">"ideias → páginas reais"</span><span class="tok-punc">,</span></span></span>
+              <span class="code__line"><span class="code__num">4</span><span class="code__text">  <span class="tok-prop">stack</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"HTML"</span><span class="tok-punc">,</span> <span class="tok-str">"CSS"</span><span class="tok-punc">,</span> <span class="tok-str">"JS"</span><span class="tok-punc">],</span></span></span>
+              <span class="code__line"><span class="code__num">5</span><span class="code__text">  <span class="tok-prop">cafe</span><span class="tok-punc">:</span> <span class="tok-bool">true</span></span></span>
+              <span class="code__line"><span class="code__num">6</span><span class="code__text"><span class="tok-punc">};</span></span></span>
+              <span class="code__line"><span class="code__num">7</span><span class="code__text"><span class="tok-comment">// primeiro de muitos</span></span></span>
+            </div>
+            <div class="window__preview">
+              <span class="preview__tag">resultado</span>
+              <p class="preview__title">Olá, mundo!</p>
+              <p class="preview__text">Sua ideia pode ser a próxima página no ar.</p>
+              <span class="preview__cta">Ver projeto <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAIXA DE HABILIDADES ===================== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span class="ticker__item">HTML</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">CSS</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">JavaScript</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">IA no desenvolvimento</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+        </div>
+        <div class="ticker__group">
+          <span class="ticker__item">HTML</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">CSS</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">JavaScript</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">IA no desenvolvimento</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+        </div>
+        <div class="ticker__group">
+          <span class="ticker__item">HTML</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">CSS</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">JavaScript</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">IA no desenvolvimento</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+        </div>
+        <div class="ticker__group">
+          <span class="ticker__item">HTML</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">CSS</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">JavaScript</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">IA no desenvolvimento</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+        </div>
+        <div class="ticker__group">
+          <span class="ticker__item">HTML</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">CSS</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">JavaScript</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">IA no desenvolvimento</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+        </div>
+        <div class="ticker__group">
+          <span class="ticker__item">HTML</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">CSS</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">JavaScript</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+          <span class="ticker__item">IA no desenvolvimento</span><svg class="ticker__star" viewBox="0 0 24 24" focusable="false"><use href="#icon-spark"></use></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="section about" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow"><span class="eyebrow__num">01</span> Sobre mim</p>
+          <h2 class="section-title" id="sobre-titulo">Curiosidade que virou <span class="mark">código</span>.</h2>
+          <p class="section-lead">Uma trajetória que está só começando — com muito estudo, prática e vontade de fazer acontecer.</p>
+        </header>
+
+        <div class="about__grid">
+          <aside class="id-card" aria-label="Cartão de apresentação de João J Silva">
+            <div class="id-card__top">
+              <span>Portfólio pessoal</span>
+              <span>2026</span>
+            </div>
+            <p class="id-card__sticker" aria-hidden="true">olá, mundo!</p>
+            <p class="id-card__monogram" aria-hidden="true">João<span>.</span></p>
+            <div class="id-card__bottom">
+              <div>
+                <p class="id-card__name">João J Silva</p>
+                <p class="id-card__role">Desenvolvedor Web</p>
+              </div>
+              <span class="id-card__chip" aria-hidden="true">&lt;/&gt;</span>
+            </div>
+          </aside>
+
+          <div class="about__body">
+            <p class="about__lead">Meu nome é <strong>João J Silva</strong> e sou um desenvolvedor web iniciante apaixonado por criar coisas na internet.</p>
+            <p>Comecei há pouco tempo nessa jornada, mas desde o primeiro <span class="about__hello">"Olá, mundo!"</span> me apaixonei pelo processo de transformar ideias em páginas reais usando HTML, CSS e JavaScript. Uso bastante inteligência artificial para acelerar meu aprendizado e criar soluções mais inteligentes.</p>
+            <p>O que mais me motiva é ver um projeto saindo do papel e se tornando algo que as pessoas realmente podem usar e interagir. Estou animado para continuar evoluindo, aprender novas tecnologias e transformar minha curiosidade em códigos que fazem diferença.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HABILIDADES ===================== -->
+    <section class="section section--soft skills" id="habilidades" aria-labelledby="habilidades-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow"><span class="eyebrow__num">02</span> Habilidades</p>
+          <h2 class="section-title" id="habilidades-titulo">O que eu já sei <span class="mark">colocar no ar</span>.</h2>
+          <p class="section-lead">Aprendo fazendo: estas são as ferramentas que uso para transformar ideias em páginas funcionais.</p>
+        </header>
+
+        <ul class="skills__grid">
+          <li>
+            <article class="skill-card skill-card--lime">
+              <div class="skill-card__top">
+                <span class="skill-card__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-code"></use></svg></span>
+                <span class="skill-card__num" aria-hidden="true">01</span>
+              </div>
+              <h3 class="skill-card__title">HTML</h3>
+              <p class="skill-card__text">A base de qualquer página: organizo o conteúdo com estrutura clara, semântica e acessível.</p>
+            </article>
+          </li>
+          <li>
+            <article class="skill-card skill-card--pink">
+              <div class="skill-card__top">
+                <span class="skill-card__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-layout"></use></svg></span>
+                <span class="skill-card__num" aria-hidden="true">02</span>
+              </div>
+              <h3 class="skill-card__title">CSS</h3>
+              <p class="skill-card__text">Layout responsivo e identidade visual para deixar cada interface bonita, coerente e fácil de usar.</p>
+            </article>
+          </li>
+          <li>
+            <article class="skill-card skill-card--ink">
+              <div class="skill-card__top">
+                <span class="skill-card__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-bolt"></use></svg></span>
+                <span class="skill-card__num" aria-hidden="true">03</span>
+              </div>
+              <h3 class="skill-card__title">JavaScript</h3>
+              <p class="skill-card__text">Interações simples e funcionais para a página responder ao que a pessoa faz.</p>
+            </article>
+          </li>
+          <li>
+            <article class="skill-card skill-card--green">
+              <div class="skill-card__top">
+                <span class="skill-card__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-sparkles"></use></svg></span>
+                <span class="skill-card__num" aria-hidden="true">04</span>
+              </div>
+              <h3 class="skill-card__title">IA para desenvolvimento</h3>
+              <p class="skill-card__text">Uso inteligência artificial para aprender mais rápido, revisar ideias e encontrar soluções com mais agilidade.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== PROJETOS ===================== -->
+    <section class="section section--dark projects" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow"><span class="eyebrow__num">03</span> Projetos</p>
+          <h2 class="section-title" id="projetos-titulo">Do papel para a <span class="text-lime">tela</span>.</h2>
+          <p class="section-lead">Comecei há pouco tempo, mas já tenho um projeto no ar. Este é o primeiro de muitos.</p>
+        </header>
+
+        <article class="project-card" aria-labelledby="projeto-portfolio-titulo">
+          <div class="project-card__preview" aria-hidden="true">
+            <div class="project-mock">
+              <div class="project-mock__bar">
+                <span class="project-mock__dot"></span><span class="project-mock__dot"></span><span class="project-mock__dot"></span>
+                <span class="project-mock__url">joaozinho.com</span>
+              </div>
+              <div class="project-mock__page">
+                <div class="project-mock__nav">
+                  <span class="project-mock__logo">J.</span>
+                  <span class="project-mock__links"><span></span><span></span><span></span></span>
+                </div>
+                <div class="project-mock__hero">
+                  <span class="project-mock__pill"><span class="project-mock__pill-dot"></span>Disponível para projetos</span>
+                  <p class="project-mock__name">João J Silva</p>
+                  <p class="project-mock__role">– Desenvolvedor <span>Web</span></p>
+                  <span class="project-mock__line"></span>
+                  <span class="project-mock__line project-mock__line--short"></span>
+                  <span class="project-mock__actions">
+                    <span class="project-mock__btn project-mock__btn--primary">Ver projetos</span>
+                    <span class="project-mock__btn project-mock__btn--secondary">Contato</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+            <span class="project-card__badge">no ar</span>
+          </div>
+
+          <div class="project-card__content">
+            <div class="project-card__meta">
+              <span class="project-card__index">Projeto 01</span>
+              <span class="project-card__status">No ar</span>
+            </div>
+            <h3 class="project-card__title" id="projeto-portfolio-titulo">Meu portfólio</h3>
+            <p class="project-card__desc">Landing page com objetivo de mostrar meu trabalho e jornada profissional.</p>
+            <ul class="tech-list" aria-label="Tecnologias usadas neste projeto">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <a class="btn btn--secondary project-card__link" href="https://joaozinho.com" target="_blank" rel="noopener noreferrer">Ver projeto <span class="sr-only">(abre em uma nova aba)</span> <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section class="section contact" id="contato" aria-labelledby="contato-titulo">
+      <div class="container">
+        <header class="section-head section-head--contact">
+          <p class="eyebrow"><span class="eyebrow__num">04</span> Contato</p>
+          <h2 class="section-title" id="contato-titulo">Vamos conversar <svg class="contact__spark" aria-hidden="true" focusable="false"><use href="#icon-spark"></use></svg></h2>
+          <p class="section-lead">Estou aberto a oportunidades, projetos freelance e boas conversas sobre tecnologia. Escolha o canal que preferir.</p>
+        </header>
+
+        <ul class="contact__grid">
+          <li>
+            <a class="contact-card" href="mailto:eu@joaozinho.com">
+              <span class="contact-card__top">
+                <span class="contact-card__icon contact-card__icon--primary" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-mail"></use></svg></span>
+                <span class="contact-card__arrow" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-arrow-up-right"></use></svg></span>
+              </span>
+              <span class="contact-card__label">E-mail</span>
+              <span class="contact-card__value">eu@joaozinho.com</span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-card" href="https://linkedin.com/joaozinho" target="_blank" rel="noopener noreferrer">
+              <span class="contact-card__top">
+                <span class="contact-card__icon contact-card__icon--secondary" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-linkedin"></use></svg></span>
+                <span class="contact-card__arrow" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-arrow-up-right"></use></svg></span>
+              </span>
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__value">linkedin.com/joaozinho<span class="sr-only"> (abre em uma nova aba)</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-card" href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer">
+              <span class="contact-card__top">
+                <span class="contact-card__icon contact-card__icon--accent" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-whatsapp"></use></svg></span>
+                <span class="contact-card__arrow" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-arrow-up-right"></use></svg></span>
+              </span>
+              <span class="contact-card__label">WhatsApp</span>
+              <span class="contact-card__value">(11) 99999-9999<span class="sr-only"> (abre em uma nova aba)</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand brand--footer" href="#inicio">
+        <span class="brand__mark" aria-hidden="true">J</span>
+        <span class="brand__name">joãozinho<span class="brand__tld">.dev</span></span>
+        <span class="sr-only">— João J Silva, voltar ao início</span>
+      </a>
+      <p class="site-footer__note">Feito com HTML, CSS e JavaScript — e muita curiosidade.</p>
+      <div class="site-footer__meta">
+        <span>© <span data-year>2026</span> João J Silva</span>
+        <a class="site-footer__top" href="#inicio">Voltar ao topo <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
